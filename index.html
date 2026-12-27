@@ -728,7 +728,7 @@
                 <div>
                     <div class="name">Manish Kumar Singh</div>
                     <h1>Building Digital Experiences That Make an Impact.</h1>
-                    <p style="margin-top:20px;color:var(--text)">Full Stack Developer | React &amp; Next.js Developer
+                    <p style="margin-top:20px;color:var(--text)">Full Stack Developer | Software Developer | AI Developer
                     </p>
                     <p>I build fast websites, APIs and dashboards, and take them all the way from first screen to live
                         server.</p>
@@ -736,12 +736,14 @@
                     <div class="row"><a class="btn p mag" href="#work">Explore My Work</a><a class="btn mag"
                             href="#contact">Let’s Connect</a></div>
                     <div class="row soc"><a href="https://github.com/Manishkumarsingh20" target="_blank"
-                            rel="noopener">GitHub</a><a data-li target="_blank" rel="noopener">LinkedIn</a><a
+                            rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/manish-kumarsingh/" target="_blank" rel="noopener">LinkedIn</a><a
                             data-mail>Email</a></div>
                 </div>
                 <div class="orb" aria-hidden="true">
-                    <div class="ring"><span style="left:50%;top:2%">React</span><span
-                            style="left:96%;top:65%">Node.js</span><span style="left:8%;top:72%">Next.js</span></div>
+                    <div class="ring"> <span style="left:50%;top:0">Web</span>
+    <span style="left:100%;top:50%">Software</span>
+    <span style="left:50%;top:100%">SaaS</span>
+    <span style="left:0;top:50%">AI</span></div>
                     <div class="core">MKS</div>
                 </div>
             </div><a class="scroll" href="#about">Scroll to explore ↓</a>
@@ -750,10 +752,14 @@
         <section id="about">
             <div class="w rv">
                 <h2>I like problems that end in something people can use.</h2>
-                <p>I’m a web developer in New Delhi with a B.Tech in Electrical Engineering. I’ve built job portals,
-                    analytics dashboards, real estate websites and the backends behind them.</p>
-                <p style="margin-top:16px">My approach: keep the code clear, automate the repetitive work, and stay
-                    responsible for it after launch. I use AI tools such as Claude Code to debug and ship faster.</p>
+                <p>Hi, I'm Manish Kumar Singh, a developer who loves turning ideas into websites people enjoy using.
+I'm curious by nature, and I like solving problems one step at a time.</p>
+                <p style="margin-top:16px">For me, good work means clear thinking, honest communication and care for the small details.
+I believe a great website should feel simple, welcoming and easy to explore.
+I enjoy listening first, understanding what people need and then shaping it into something real.</p>
+<p>Every project teaches me something new, and I bring that learning into the next one.
+When a challenge gets tough, I stay patient and keep going until it works.
+I'm always learning, always improving and ready for what comes next.</p>
                 <div class="stats">
                     <p><b data-n="4">4</b>years in web roles</p>
                     <p><b data-n="10">10</b>projects and systems</p>
@@ -799,10 +805,10 @@
                     <h3>67.8%</h3>
                     <p>High School (10th), Holy Cross High School</p>
                 </div>
-                <h2 style="margin-top:56px">Personal details</h2>
+                <!-- <h2 style="margin-top:56px">Personal details</h2>
                 <p>Residence: Khanpur near Saket, New Delhi<br>Place of birth: Nautanwa, UP<br>Date of birth:
                     01-07-1998<br>Mobile: <a href="tel:+917266040980">7266040980</a><br>LinkedIn: Manish Kumar
-                    Singh<br>GitHub: Manishkumarsingh20</p>
+                    Singh<br>GitHub: Manishkumarsingh20</p> -->
             </div>
         </section>
         <section id="process">
@@ -842,20 +848,23 @@
     </footer>
     <script>
         // Edit these two
-        const EMAIL = 'manishkumarsingh1798@gmail.com', LINKEDIN = 'https://www.linkedin.com/';
+        const EMAIL = 'manishkumarsingh1798@gmail.com', LINKEDIN = 'https://www.linkedin.com/in/manish-kumarsingh/';
         const $ = s => document.querySelector(s), $$ = s => document.querySelectorAll(s);
         document.documentElement.classList.add('js');
         $$('[data-mail]').forEach(a => {a.href = 'mailto:' + EMAIL; if ('show' in a.dataset) a.textContent = EMAIL});
         $$('[data-li]').forEach(a => a.href = LINKEDIN);
-        $('#sk').innerHTML = Object.entries({Frontend: 'HTML5,CSS3,JavaScript (ES6+),TypeScript,React.js,Next.js,Bootstrap,Tailwind CSS (basic)', Backend: 'Node.js,Express.js,PHP,REST API development,API integration,Python (basic)', Database: 'MongoDB,MySQL,Database management', 'CMS and no-code': 'WordPress,Elementor,Bubble.io,Framer', 'AI tools': 'ChatGPT,OpenAI Codex,Claude,Claude Code,AI integration in VS Code,AI-assisted development', 'Version control and tools': 'Git,GitHub,Visual Studio Code,Postman,npm,Figma', 'Hosting and deployment': 'Hostinger,BigRock,cPanel,Render,CyberPanel,VPS hosting,Website deployment', Professional: 'Problem solving,Debugging,Time management,Team collaboration,Adaptability,Independent project management', Languages: 'English,Hindi'}).map(([k, v]) => `<div class="sk"><h3>${k}</h3><div>${v.split(',').map(x => `<span>${x}</span>`).join('')}</div></div>`).join('');
+        $('#sk').innerHTML = Object.entries({Frontend: 'HTML5,CSS3,JavaScript (ES6+),TypeScript(basic),React.js,Next.js,Bootstrap,Tailwind CSS (basic)', Backend: 'Node.js,Express.js,PHP,REST API development,API integration,Python (basic)', Database: 'MongoDB,MySQL,Database management', 'CMS and no-code': 'WordPress,Elementor,Bubble.io,Framer', 'AI tools': 'ChatGPT,OpenAI Codex,Claude,Claude Code,AI integration in VS Code,AI-assisted development', 'Version control and tools': 'Git,GitHub,Visual Studio Code,Postman,npm,Figma', 'Hosting and deployment': 'Hostinger,BigRock,cPanel,Render,CyberPanel,VPS hosting,Website deployment', Professional: 'Problem solving,Debugging,Time management,Team collaboration,Adaptability,Independent project management', Languages: 'English,Hindi'}).map(([k, v]) => `<div class="sk"><h3>${k}</h3><div>${v.split(',').map(x => `<span>${x}</span>`).join('')}</div></div>`).join('');
         // title, description, tech, live URL, GitHub repo URL, colour
         $('#pj').innerHTML = [
-            ['Propzilla.ae', 'Real estate website for the Dubai market, with CRM lead capture and multilingual pages.', 'Next.js, Leadrat CRM, Google Translation API, WordPress', 'https://propzilla.ae', '', '#2d55c9'],
-            ['Luxury Residences', 'Property website with filters, dynamic components and JSON-based data.', 'JavaScript, JSON, WordPress', '', '', '#7040b8'],
-            ['Admin and content platform', 'Full stack app with dashboard, login, user management, pages and blogs.', 'Next.js, TypeScript, JWT', '', '', '#17758a'],
-            ['Uptime monitor', 'Checks websites and emails an alert when one goes down.', 'Node.js, Render, email alerts', '', '', '#23705a'],
-            ['Gradbay job portal', 'Contributed to a platform for finding and applying to jobs.', 'React, Express, Node.js, MongoDB', '', '', '#8a3d78']
-        ].map(([t, d, k, u, g, c], i) => `<article class="pj ${i ? '' : 'big'}"><div class="shot" style="--a:${c}" ><img src="project-${i + 1}.jpg" alt="Preview of ${t}"></div><div><h3>${t}</h3><p>${d}</p><p class="tech">${k}</p><div class="row">${[['Live Demo', u], ['GitHub', g]].map(([l, h]) => h ? `<a class="btn" href="${h}" target="_blank" rel="noopener">${l}</a>` : `<button class="btn" onclick="this.textContent='Link coming soon'">${l}</button>`).join('')}</div></div></article>`).join('');
+            ['Propzilla Dubai', 'Real estate website for the Dubai market, with CRM lead capture and multilingual pages.', '', 'https://propzilla.ae', '', '#2d55c9'],
+            ['Luxury Residences', 'Property website with filters, dynamic components and JSON-based data.', '', 'https://www.luxuryresidences.in/', '', '#7040b8'],
+            ['Prozilla India', 'Real estate website for the Dubai market.', '', 'https://www.propzilla.in/', '', '#6910f8'],
+            ['Admin and content platform', 'Full stack app with dashboard, login, user management, pages and blogs.', '', '', '', '#17758a'],
+            ['Uptime monitor', 'Checks websites and emails an alert when one goes down.', '', 'https://adtracker-1.onrender.com/', '', '#23705a'],
+            ['Prodhub', 'Project management platform, enabling users to organize & manage project.', '', 'https://www.prodhub.ai/', '', '#8a2d78'],
+            ['Teamstack', 'Worked on an AI-powered platform designed to predict team and project success rates.', '', 'https://teamstack.ai/', '', '#8a2d78'],
+            ['Gradbay job portal', 'Contributed to a platform for finding and applying to jobs.', '', 'https://www.gradbay.com/', '', '#8a9d78']
+        ].map(([t, d, k, u, g, c], i) => `<article class="pj ${i ? '' : 'big'}"><div class="shot" style="--a:${c}" ><img src="project-${i + 1}.png" alt="Preview of ${t}"></div><div><h3>${t}</h3><p>${d}</p><p class="tech">${k}</p><div class="row">${[['Live Demo', u], ['GitHub', g]].map(([l, h]) => h ? `<a class="btn" href="${h}" target="_blank" rel="noopener">${l}</a>` : `<button class="btn" onclick="this.textContent='Link coming soon'">${l}</button>`).join('')}</div></div></article>`).join('');
         $('#xp').innerHTML = [
             ['Web Developer', 'TeamIT Marketing, Gurgaon', '17 June 2024 to present', ['Full stack website development: independently designed, developed and maintained the complete Propzilla.ae real estate website for the Dubai market with Next.js', 'API and CRM integration: connected the Leadrat CRM API to enquiry forms to automate lead collection and transfer', 'Third-party API integration: Google Cloud Translation API for multilingual pages and international users', 'Backend and database: SQL database connectivity, backend functions and RESTful APIs', 'Email and data automation: PHPMailer, SMTP and Google Sheets for notifications and enquiry management', 'WordPress CMS: blog management and custom blog layouts for Propzilla.ae and Luxury Residences', 'Luxury Residences: custom functions, property filters, dynamic components and JSON data handling', 'Full stack application: independently built with Next.js, TypeScript and CSS, with admin panel and dashboard', 'Authentication and content: JWT, login and logout, user management, dynamic pages, blogs and redirects', 'Centralised backend: Node.js service for submissions, CRM, email and Google Sheets across micro websites; migrated PHP to JavaScript and Node.js', 'AI-assisted development: Claude Code, OpenAI Codex and ChatGPT for features, debugging, troubleshooting and performance', 'Deployment and infrastructure: Hostinger VPS, shared hosting and Render; BigRock domain migrations, DNS, nameservers, and Google Workspace and Microsoft Outlook email migrations', 'Uptime monitoring: independently built and deployed on Render, with email alerts when a site goes down', 'Activity and location tracking: Render app monitoring visitor location, visit frequency and activity'], 'Next.js, TypeScript, Node.js, PHP, SQL, Hostinger, Render'],
             ['Web Developer', 'Sattvik Council of India, Noida', 'July 2023 to March 2024', ['Independently designed, developed and deployed responsive websites of Indonesia and Singapore', 'Developed scalable web applications with the MERN stack', 'Designed and implemented RESTful APIs between frontend and backend', 'Designed and developed the responsive, user-friendly Sattvik Certification website', 'Integrated frontend components with backend services'], 'MongoDB, Express, React, Node.js'],
